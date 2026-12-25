@@ -50,4 +50,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/vivek07-s/leetcode/tree/master/0383-ransom-note) |
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vivek07-s/leetcode/tree/master/0672-bulb-switcher-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vivek07-s/leetcode/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vivek07-s/leetcode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vivek07-s/leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
