@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vivek07-s/leetcode/tree/master/0001-two-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek07-s/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/vivek07-s/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/vivek07-s/leetcode/tree/master/0724-find-pivot-index) |
 | [1470-shuffle-the-array](https://github.com/vivek07-s/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/vivek07-s/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek07-s/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/vivek07-s/leetcode/tree/master/0704-binary-search) |
 ## Simulation
 |  |
 | ------- |
